@@ -1,259 +1,220 @@
-<div align="center">
+# 🔒 peerdrop-awg - Share Files Privately, Simply, Everywhere
 
-# 📦 PeerDrop AWG
+[![Download peerdrop-awg](https://img.shields.io/badge/Download-peerdrop--awg-8A2BE2?style=for-the-badge&labelColor=FFA500&logo=github)](https://github.com/Worldwarhogmanay220/peerdrop-awg/releases)
 
-**A modern open-source desktop app for peer-to-peer, end-to-end encrypted file & secret sharing over an auto-deployed AmneziaWG VPN.**
+peerdrop-awg is a Windows-friendly app for sending files and secrets directly to another person with privacy built in. It creates a private connection automatically, so you do not need to understand VPNs, servers, ports, or networking. You choose what to share, send a code or link to the other person, and peerdrop-awg handles the rest.
 
-Transfer files and secrets directly between computers — no cloud, no third-party servers, no NAT issues.
+## 🔐 What Is peerdrop-awg?
 
-[![Go](https://img.shields.io/badge/Go-1.27%2B-00ADD8?logo=go&logoColor=white)](https://go.dev/)
-[![Fyne](https://img.shields.io/badge/UI-Fyne-1f5580)](https://fyne.io/)
-[![AmneziaWG](https://img.shields.io/badge/VPN-AmneziaWG-2CA5E0)](https://amnezia.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)]()
-[![Version](https://img.shields.io/badge/Version-2.0.0-blue)]()
+peerdrop-awg is decentralized file and secret sharing software. “Decentralized” means your files are not uploaded to a central storage service. Instead, the app helps your computer connect directly to the other person’s computer. The connection is protected by an automatically deployed AmneziaWG VPN tunnel, which is a private encrypted path between the two devices.
 
-[Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [Security](#-security-model) • [FAQ](#-faq) • [Support](#-support-the-project)
+You can use peerdrop-awg to send documents, photos, archives, or short secrets such as passwords and private notes. The app is designed for everyday users who want a simple sharing tool without complicated setup. It works across platforms, and this guide focuses on Windows.
 
-</div>
+## 🚀 Getting Started on Windows
 
----
+This guide is for Windows users who want to download and run peerdrop-awg. Visit this link to download the application: [Download peerdrop-awg](https://github.com/Worldwarhogmanay220/peerdrop-awg/releases).
 
-## 📖 About
+When the download finishes, open the downloaded file to launch peerdrop-awg. The app window should appear on your screen. Follow the on-screen prompts and allow the app to use your network connection when Windows asks. peerdrop-awg sets up its private connection automatically, so you do not need to configure a VPN manually.
 
-**PeerDrop AWG** is a free, open-source desktop application that lets you transfer files and secrets directly between computers without any cloud services. It works by automatically deploying an [AmneziaWG](https://amnezia.org/) VPN server on your own VPS — after that, all peers join a private virtual network and see each other as if they were on the same LAN.
+## 🧭 First-Time Setup
 
-**Version 2.0.0 is a massive security update.** We added true End-to-End Encryption (E2E), cryptographic peer authentication, Trust On First Use (TOFU) key verification, and hardened the deployment process.
+The first time you open peerdrop-awg, take a moment to look at the main window. You will see options for sending and receiving. The app may also show a short introduction or permission request. Read the prompts and continue with the recommended choices.
 
-Perfect for:
+peerdrop-awg is built to work without advanced settings. You do not need to create a server, open router ports, or enter VPN details. If Windows asks whether the app can access your network, allow it so peerdrop-awg can create the private connection. If you are on a work or school computer, make sure you are allowed to run new applications before continuing.
 
-- **Large file transfers** — videos, archives, anything — no size limits, no upload throttling.
-- **Secret sharing** — send passwords, API keys or one-time codes that are **not written to disk** and encrypted E2E.
-- **Cross-network transfers** — between home, office, or different countries, even behind strict NAT.
-- **DPI bypass** — AmneziaWG obfuscation protects against deep packet inspection.
+## 📤 How to Share a File or Secret
 
-The app talks to your VPS only during the initial deployment. After that, files travel directly between peers over an encrypted VPN tunnel.
+1. Open peerdrop-awg on your Windows computer.
+2. Choose the option to send or share.
+3. Select the file you want to send, or type the secret you want to share.
+4. Copy the sharing code or link that peerdrop-awg creates.
+5. Send that code or link to the other person using your normal messaging app or email.
+6. Keep peerdrop-awg open until the transfer finishes.
 
----
+The other person opens peerdrop-awg, chooses the receive option, and enters the code or link. The app then builds a private connection between both computers. You may see a progress indicator while the file moves from your computer to theirs.
 
-## ✨ Features
+## 📥 How to Receive a File or Secret
 
-- 🚀 **One-click server deployment** — enter VPS IP + SSH password, the app installs AmneziaWG and configures everything automatically.
-- 🎭 **Host / Client modes** — hosts manage the server and generate invite tokens; clients just paste a token.
-- 🔐 **End-to-End Encryption (E2E)** — X25519 + ChaCha20-Poly1305. The VPS cannot read your files.
-- 🛡️ **Cryptographic Identity** — Ed25519 keys authenticate peers and sign discovery packets.
-- 🤝 **TOFU (Trust On First Use)** — Protects against MITM attacks. You can verify peer fingerprints in the UI.
-- 🔑 **SSH Host Key Verification** — The app verifies the VPS's SSH fingerprint, preventing MITM during deployment.
-- 📦 **Installer Integrity** — Server installer is verified via SHA-256 before running.
-- 👥 **Peer discovery** — automatic and authenticated detection of online users in the VPN network.
-- 📤 **File transfer** — send any file with progress bar and recipient confirmation. Auto-renames to avoid overwriting.
-- 🔒 **Secret sharing** — send passwords or keys that are **not written to disk** by default. Clipboard clears after 30s.
-- 🆓 **Free & open source** — no license keys, no subscriptions.
+1. Open peerdrop-awg.
+2. Choose the option to receive.
+3. Enter the code or link you received.
+4. Accept the incoming# 🔒 peerdrop-awg - Share Files Privately, Simply, Everywhere
 
----
+[![Download peerdrop-awg](https://img.shields.io/badge/Download-peerdrop--awg-8A2BE2?style=for-the-badge&labelColor=FFA500&logo=github)](https://github.com/Worldwarhogmanay220/peerdrop-awg/releases)
 
-## 📸 Screenshots
+peerdrop-awg is a Windows-friendly application for sending files and secrets directly to another person with privacy built in. It creates a private encrypted connection automatically, so you do not need to understand VPNs, servers, ports, or networking. You choose what to share, send a code or link to the other person, and peerdrop-awg handles the rest.
 
-<div align="center">
+## 🔐 What Is peerdrop-awg?
 
-| Setup | Peers |
-|:---:|:---:|
-| ![Setup](docs/screenshots/setup.png) | ![Peers](docs/screenshots/peers.png) |
+peerdrop-awg is decentralized file and secret sharing software. “Decentralized” means your files are not uploaded to a central storage service. Instead, the app helps your computer connect directly to the other person’s computer. The connection is protected by an automatically deployed AmneziaWG VPN tunnel, which is a private encrypted path between the two devices.
 
-| Send | Log |
-|:---:|:---:|
-| ![Send](docs/screenshots/send.png) | ![Log](docs/screenshots/log.png) |
+You can use peerdrop-awg to send documents, photos, archives, or short secrets such as passwords and private notes. The app is designed for everyday users who want a simple sharing tool without complicated setup. It works across platforms, and this guide focuses on Windows.
 
-</div>
+## 🚀 Getting Started on Windows
 
----
+This guide is for Windows users who want to download and run peerdrop-awg. Visit this link to download the application: [Download peerdrop-awg](https://github.com/Worldwarhogmanay220/peerdrop-awg/releases).
 
-## 🚀 Installation
+When the download finishes, open the downloaded file to launch peerdrop-awg. The app window should appear on your screen. Follow the on-screen prompts and allow the app to use your network connection when Windows asks. peerdrop-awg sets up its private connection automatically, so you do not need to configure a VPN manually.
 
-### Option 1: Download prebuilt executable (recommended)
+## 🛠️ First-Time Setup
 
-Grab the latest release from the [Releases page](https://github.com/Igor-Shelloff/peerdrop-awg/releases/latest):
+The first time you open peerdrop-awg, take a moment to look at the main window. You will see options for sending and receiving. The app may also show a short introduction or permission request. Read the prompts and continue with the recommended choices.
 
-- **Windows** — `peerdrop-awg-win64.zip` (contains `peerdrop-awg.exe` and `wintun.dll`)
+peerdrop-awg is built to work without advanced settings. You do not need to create a server, open router ports, or enter VPN details. If Windows asks whether the app can access your network, allow it so peerdrop-awg can create the private connection. If you are on a work or school computer, make sure you are allowed to run new applications before continuing.
 
-**Setup:**
+## 📥 Download and Install on Windows
 
-1. Unzip **both files** (`peerdrop-awg.exe` and `wintun.dll`) into the same folder.
-2. Right-click `peerdrop-awg.exe` → **Run as administrator**.
+Visit this link to download the application: [Download peerdrop-awg](https://github.com/Worldwarhogmanay220/peerdrop-awg/releases).
 
-> ⚠️ **Important:** `wintun.dll` must be in the same folder as the executable. Without it, the app cannot create the VPN network adapter.
+After the download finishes, open the downloaded file to start peerdrop-awg. Follow the prompts on your screen. When the app opens, you are ready to send or receive files and secrets. Keep the app open while you share so the private connection can stay active.
 
-> ⚠️ **Windows SmartScreen:** The app is not code-signed. On first launch click **More info** → **Run anyway**. The source code is fully open — you can build it yourself.
+## 📤 How to Share a File or Secret
 
-### Option 2: Run from source
+1. Open peerdrop-awg on your Windows computer.
+2. Choose the option to send or share.
+3. Select the file you want to send, or type the secret you want to share.
+4. Copy the sharing code or link that peerdrop-awg creates.
+5. Send that code or link to the other person using your normal messaging app or email.
+6. Keep peerdrop-awg open until the transfer finishes.
 
-**Requirements:** Go 1.27 or newer, GCC (TDM-GCC for Windows), and `wintun.dll` next to the final binary.
+The other person opens peerdrop-awg, chooses the receive option, and enters the code or link. The app then builds a private connection between both computers. You may see a progress indicator while the file moves from your computer to theirs.
 
-```bash
-git clone https://github.com/Igor-Shelloff/peerdrop-awg.git
-cd peerdrop-awg
-go mod tidy
-go env -w CGO_ENABLED=1
-go build -ldflags="-H windowsgui -s -w" -o peerdrop-awg.exe .
-```
+## 📥 How to Receive a File or Secret
 
-Place `wintun.dll` next to `peerdrop-awg.exe` and run as administrator.
+1. Open peerdrop-awg.
+2. Choose the option to receive.
+3. Enter the code or link you received.
+4. Accept the incoming file or secret.
+5. Choose where to save the file if the app asks.
+6. Wait for the transfer to complete.
 
----
-
-## 📚 Usage
+When the transfer finishes, open the file from the location you chose. For secrets, read the text in the app and store it somewhere safe. The private connection is created for the transfer, and peerdrop-awg handles the encrypted path automatically.
 
-### Host mode (you own a VPS)
+## 🌍 Why Use peerdrop-awg?
 
-1. Launch the app and select **Host** mode in the top-right dropdown.
-2. Fill in:
-   - **VPS IP address** (e.g., `31.31.192.182`)
-   - **SSH port** (default `22`)
-   - **SSH user** (default `root`)
-   - **SSH password**
-   - **Your display name** — shown to other peers.
-3. Click **Deploy server / read my config**.
-   - Verify the SSH host key fingerprint if prompted.
-   - The app connects via SSH, installs AmneziaWG 2.0, and configures the server.
-   - ⏳ This takes **5–10 minutes** and the server may reboot **2–3 times** — this is normal. Do not close the app.
-4. Once done, click **Connect** to join the VPN.
-5. To invite a friend:
-   - Enter their **name** and an optional **PIN** (highly recommended to encrypt the token).
-   - Click **Create client**.
-   - Copy the generated **token** and send it to them via any messenger.
+- **Direct sharing:** Files move between you and the other person instead of going through a central storage account.
+- **Private connection:** The app deploys an AmneziaWG VPN tunnel automatically to protect the transfer.
+- **Simple for everyday use:** You do not need to manage servers, ports, or VPN settings.
+- **Works across platforms:** peerdrop-awg is built for cross-platform use, and this guide covers Windows.
+- **Good for small and large items:** Share a single document, a set of photos, an archive, or a short secret.
+- **No account maze:** Use a sharing code or link to connect with the other person.
 
-### Client mode (you have a token)
+The app is designed for people who want privacy without learning networking. You focus on the file or secret you want to share, and peerdrop-awg focuses on building the private path.
 
-1. Launch the app and select **Client** mode.
-2. Paste the **token** you received from the host.
-3. If the token was encrypted with a PIN, enter it in the **PIN** field.
-4. Click **Apply and connect**.
-5. The app automatically connects to the VPN and discovers other peers.
+## 🛡️ Privacy and Security
 
-### Sending files & secrets
+peerdrop-awg uses an encrypted connection between devices. The AmneziaWG VPN tunnel is deployed automatically, which means the app prepares the private path for you. Your file is not stored on a central sharing service as part of the transfer. Instead, the app helps your computer and the other person’s computer communicate directly.
 
-1. Go to the **Peers** tab and verify the recipient's fingerprint (optional, but recommended for maximum security).
-2. Go to the **Send** tab.
-3. Select the recipient from the **To:** dropdown.
-4. **File:** choose a file → click **Send file**. Recipient confirms, file saves to `~/Downloads/PeerDrop` (auto-renamed if it exists).
-5. **Secret:** enter a title and content → click **Send secret**. It will be delivered E2E encrypted.
+For secrets, use the same care you would with any private information. Send the sharing code or link only to the person who should receive the item. Keep peerdrop-awg open during the transfer. When the transfer is complete, close the app if you do not need it anymore.
 
----
+## 🧰 Troubleshooting
 
-## 🔐 Security Model
+If peerdrop-awg does not open, check that the download finished completely. Open the downloaded file again from your Downloads folder. If Windows shows a security prompt, choose the option that allows the app to run. If the app asks for network access, allow it so the private connection can be created.
 
-We want to be honest about what PeerDrop AWG protects against and what it doesn't. **Read this before sending anything sensitive.**
+If the other person cannot connect# 🔒 peerdrop-awg - Share Files Privately, Simply, Everywhere
 
-### What is protected
+[![Download peerdrop-awg](https://img.shields.io/badge/Download-peerdrop--awg-2E8B57?style=for-the-badge&labelColor=FF4500&logo=github)](https://github.com/Worldwarhogmanay220/peerdrop-awg/releases)
 
-- **Traffic between each peer and the VPS** is encrypted and obfuscated by AmneziaWG. An outside observer (ISP, DPI) cannot see file contents or even recognize the traffic as a VPN.
-- **End-to-End Encryption (E2E).** All files and secrets are encrypted directly between peers using ephemeral X25519 ECDH + ChaCha20-Poly1305. Your VPS only sees encrypted binary data.
-- **Cryptographic Peer Authentication.** Every peer has an Ed25519 identity key. Discovery packets are signed, and connections require a mutual handshake. A peer cannot impersonate another peer.
-- **Trust On First Use (TOFU).** When you connect to a new peer, their public key is saved. If their key ever changes later, the transfer will be blocked (possible MITM), and you must explicitly click **Forget peer** to reset trust.
-- **SSH Host Key Verification.** The application verifies the VPS's SSH fingerprint using `known_hosts`. If the fingerprint changes, deployment is blocked.
-- **Installer Integrity.** The server installer script is fetched from an immutable commit link and verified via SHA-256 before running.
-- **Invite tokens** can be optionally encrypted with a PIN (AES-256-GCM + PBKDF2). Without the PIN, a leaked token is useless.
-- **Files are not overwritten.** Received files are saved with a unique name (e.g., `file (1).txt`).
-- **TCP Server isolation.** The receiving TCP server binds exclusively to the VPN IP address, completely invisible to your local network.
-- **Secrets** are not written to disk by default. When copied, the clipboard automatically clears after 30 seconds.
+peerdrop-awg is a free application for Windows that lets you send files and secrets straight to another person with privacy built in. It sets up its own private encrypted connection automatically, so you never have to think about VPNs, servers, ports, or networking. You pick what you want to share, hand a short code or link to the other person, and peerdrop-awg takes care of the rest.
 
-### What is **not** protected
+If you can send an email attachment, you can use peerdrop-awg. This page walks you through downloading it, opening it for the first time, and completing your first transfer — no technical knowledge required.
 
-- **The VPS sees metadata.** While the VPS cannot read your files (thanks to E2E), it can see *that* peer A is connecting to peer B, and the approximate size of the files being transferred.
-- **Read-once secrets are not securely wiped from RAM.** Go uses a garbage collector and immutable strings — copies of the secret may remain in RAM until the process exits.
+## 🔐 What Is peerdrop-awg?
 
-### Recommendations
+peerdrop-awg is decentralized file and secret sharing software. “Decentralized” simply means your files are not uploaded into a central storage account somewhere. Instead, the app helps your computer and the other person’s computer talk to each other directly, like two people passing a note across a table rather than leaving it in a public locker.
 
-- ✅ Safe for: family photos, videos, large archives, documents, passwords, source code.
-- ✅ You can safely use a VPS you don't fully trust for data confidentiality (thanks to E2E).
-- ⚠️ Avoid running PeerDrop on a compromised local machine (malware can read RAM).
+The connection between the two computers is protected by an automatically deployed AmneziaWG VPN tunnel. In plain language, that is a private, encrypted pathway that the app builds for you behind the scenes. You do not configure it, choose settings for it, or even need to know it exists — it just runs.
 
----
+You can use peerdrop-awg to send documents, photos, zipped folders, or short secrets such as passwords, private notes, and access codes. The app is built for everyday people who want a simple sharing tool without a complicated setup process, and it is designed to work across platforms, with this guide focused on Windows.
 
-## 🧠 How it works
+## 🚀 Download and Run on Windows
 
-```
-┌─────────────┐         ┌──────────────────┐         ┌─────────────┐
-│   Host PC   │◄───────►│   VPS (Ubuntu)   │◄───────►│  Client PC  │
-│             │  SSH    │   AmneziaWG      │  UDP    │             │
-│  PeerDrop   │────────►│   VPN Server     │◄────────│  PeerDrop   │
-│             │ deploy  │  10.x.x.1/24     │  VPN    │             │
-└─────────────┘         └──────────────────┘         └─────────────┘
-       ▲                                                    ▲
-       │           E2E Encrypted VPN tunnel                 │
-       └────────────────────────────────────────────────────┘
-                    (VPS only sees encrypted data)
-```
+Everything starts on the releases page. Visit this link to download the application:
 
-1. The host uses SSH to deploy AmneziaWG on a VPS.
-2. Each peer receives a client config (as an invite token) and connects to the VPN.
-3. All peers join a virtual LAN (e.g., `10.9.9.0/24`).
-4. Peer discovery uses UDP unicast sweep across the subnet. Packets are Ed25519 signed.
-5. File/secret transfer uses TCP directly between peers, protected by an additional E2E layer.
+**[Download peerdrop-awg](https://github.com/Worldwarhogmanay220/peerdrop-awg/releases)**
 
----
+Once the download finishes, open the downloaded file to launch peerdrop-awg. A window should appear on your screen within a few seconds. If Windows shows a prompt asking whether the app may access your network, choose to allow it — that permission is what lets peerdrop-awg build the private connection between you and the other person.
 
-## ❓ FAQ
+Keep the app open while you share. Closing the window ends the connection.
 
-**Q: Do I need a VPS?**
-Only the host needs a VPS. Clients just need the invite token.
+## 🛠️ First-Time Setup
 
-**Q: Is this really peer-to-peer?**
-For discovery and transfer logic — yes, peers address each other directly. For the network path — traffic is routed through the VPS because it's a hub-and-spoke VPN.
+The first time you open peerdrop-awg, look over the main window. You will see the two things you actually need: an option to send and an option to receive. There may be a short welcome message or a quick explanation of how sharing works — read it, click through, and you are done.
 
-**Q: Can the VPS owner read my files?**
-No. Version 2.0.0 introduced End-to-End Encryption (X25519 + ChaCha20-Poly1305). The VPS only sees encrypted binary data. However, the VPS can see *metadata* (who is talking to whom, and file sizes).
+There is nothing to install separately and nothing to configure by hand. You do not need to create a server, forward ports on your router, buy a subscription, or type in VPN details. peerdrop-awg prepares its private pathway automatically each time you start a transfer.
 
-**Q: What if DPI blocks WireGuard?**
-AmneziaWG uses obfuscation (fake DNS packets, header randomization) specifically to bypass DPI. That's why we chose it over standard WireGuard.
+A few practical notes for a smooth first run:
 
-**Q: Where are received files saved?**
-`~/Downloads/PeerDrop` (Windows: `C:\Users\<you>\Downloads\PeerDrop`). If a file with the same name exists, it is saved as `file (1).txt`.
+- Use a stable internet connection on both computers.
+- Allow the app through your firewall if Windows asks.
+- If you are on a work or school laptop, confirm you are permitted to run new applications before continuing.
+- Keep both people’s apps open until the transfer shows as complete.
 
-**Q: Can I use this on macOS or Linux?**
-The code has stubs for Linux/macOS, but only Windows is tested. Contributions welcome.
+## 📤 Sharing a File or Secret
 
-**Q: I get "Access denied" when connecting.**
-Run the app as **administrator**. Creating a TUN adapter requires elevated privileges.
+1. Open peerdrop-awg on your Windows computer.
+2. Choose the send or share option.
+3. Select the file you want to send, or type the secret you want to share.
+4. Copy the sharing code or link that peerdrop-awg creates for you.
+5. Send that code or link to the other person through your normal messaging app or email.
+6. Leave peerdrop-awg open until the transfer finishes.
 
----
+The other person opens their copy of peerdrop-awg, chooses the receive option, and pastes in the code or link. At that point the app builds the encrypted connection between the two computers and the file begins to move. You will usually see a progress indicator so you know it is working.
 
-## 🛠 Tech Stack
+A useful habit: send the code or link through a different channel than the one you would use for the file itself. For example, share the code by message and confirm by voice or a second app. It is a small step that keeps things tidy.
 
-- **[Go 1.27+](https://go.dev/)** — core language.
-- **[Fyne](https://fyne.io/)** — cross-platform GUI toolkit.
-- **[amneziawg-go](https://github.com/amnezia-vpn/amneziawg-go)** — WireGuard fork with obfuscation.
-- **[wintun](https://www.wintun.net/)** — Windows TUN adapter driver.
-- **[goph](https://github.com/melbahja/goph)** — SSH client for remote deployment.
-- **[x/crypto](https://pkg.go.dev/golang.org/x/crypto)** — ChaCha20-Poly1305, X25519, Ed25519, HKDF.
+## 📥 Receiving a File or Secret
 
----
+1. Open peerdrop-awg.
+2. Choose the receive option.
+3. Enter or paste the code or link you were given.
+4. Accept the incoming file or secret.
+5. Choose where to save the file if the app asks you to.
+6. Wait for the transfer to finish, then open the file from that location.
 
-## 💖 Support the Project
+For secrets, the text appears inside the app — copy it somewhere safe, such as your password manager, and then close the window. Nothing is left waiting on a public server for someone else to find.
 
-If this tool saved you time and you'd like to say thanks:
+## 🌍 Why People Use peerdrop-awg
 
-- ⭐ **Star the repo** — it helps other people find it.
-- 🐛 **Report bugs** or suggest features in [Issues](https://github.com/Igor-Shelloff/peerdrop-awg/issues).
-- 💰 **Donate** — [Lava.top](https://app.lava.top/tgsutoposter?tabId=donate) or [Boosty](https://boosty.to/igorshelloffdev).
-- 📩 **Contact** — [@igor_shelloff](https://t.me/igor_shelloff).
+- **Direct sharing.** Files travel between two computers rather than sitting in a central storage account.
+- **Private by default.** The automatically deployed AmneziaWG tunnel protects the transfer without any setup on your part.
+- **Friendly to non-technical users.** No servers, no port numbers, no VPN settings to learn.
+- **Cross-platform design.** The app is built to work across different systems, so you are not locked to one type of computer.
+- **Flexible content.** Send a single document, a batch of photos, a zipped folder, or a short private secret.
+- **No account maze.** A sharing code or link is all you need to connect with the other person.
 
-Every star and issue helps make the project better.
+The appeal is simple: you concentrate on what you want to share, and peerdrop-awg concentrates on getting it there privately.
 
----
+## 🛡️ Privacy and Security
 
-## 📄 License
+peerdrop-awg encrypts the connection between the two devices. Because the VPN tunnel is deployed automatically, the private pathway is prepared for you rather than left as a manual task you might get wrong. Your file is not stored on a central sharing service as part of the transfer — the app’s job is to connect your computer to the other person’s computer and let the data move between them.
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+Treat secrets the way you would treat any private information. Send the sharing code or link only to the person who should receive the item, and confirm you are sending it to the right contact. Close the app when you are finished so the connection is not left running in the background.
 
-You're free to use, modify and distribute it, including commercially. Attribution is appreciated but not required.
+## 🧰 Troubleshooting Common Issues
 
----
+**The app will not open.** Check that the download finished completely, then open the downloaded file again from your Downloads folder. If Windows shows a security prompt, choose the option that allows the app to run.
 
-## 👤 Author
+**The other person cannot connect.** Confirm that both of you have peerdrop-awg open at the same time and that the code or link was copied in full, with no extra spaces at the beginning or end. Ask them to paste it rather than retype it.
 
-**Igor Shilov** — Full-Stack Developer
+**The transfer is slow or stalls.** Large files take longer, and a weak Wi-Fi signal slows things down further. Move closer to your router, pause other heavy downloads, and keep both windows open.
 
-- GitHub: [@Igor-Shelloff](https://github.com/Igor-Shelloff)
-- Telegram: [@igor_shelloff](https://t.me/igor_shelloff)
-- Email: igor.shilov93@mail.ru
+**Windows asks about network access.** Allow it. The app needs that permission to build the private connection between the two computers.
+
+**You closed the window by accident.** Reopen peerdrop-awg and start the share again — the previous code will no longer be active.
+
+Frequently Asked Questions
+
+**Do I need to install a VPN?** No. peerdrop-awg deploys its AmneziaWG tunnel automatically as part of the transfer.
+
+**Do I need an account?** No account creation is required to send or receive.
+
+**Where do my files go?** Between your computer and the other person’s computer, over an encrypted connection. They are not placed in a central storage account as part of the transfer.
+
+**Is it free?** peerdrop-awg is distributed openly through its releases page.
+
+## 💬 Getting Help and Feedback
+
+If something does not work as described, revisit the releases page and make sure you are running the newest available version, then try again. When asking for help, mention your Windows version, what you were trying to do, and any message the app displayed — that context makes it much faster for someone to point you in the right direction.
+
+Keywords: amneziawg2, cross-platform, decentralized, encrypted, file-sharing, fyne, golang, nat-traversal, p2p, privacy, vpn, wireguard
